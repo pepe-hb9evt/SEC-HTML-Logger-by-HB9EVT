@@ -54,40 +54,39 @@ The basic working rules for the AI are laid down in the document `CLAUDE.md`.
 
 ## Folder structure
 
-```
-SEC-HTML-Logger/
-├── SEC-Logger-by-HB9EVT.html        # The program (one single file)
-├── CLAUDE.md                        # Rules for Claude
-├── README_deutsch_german.md         # German original of this file
-├── README.md                        # This file (English translation)
-├── DOCUMENTATION_deutsch_german.md  # Detailed documentation
-├── DOCUMENTATION.md                 # English translation of the documentation
-├── CHANGELOG_deutsch_german.md      # Changelog. Not in the repository
-├── LICENSE                          # License (MIT) and third-party material
-├── .gitignore                       # Allow-list of the files in the repository
-├── .gitattributes                   # Git settings (line endings)
-├── SEC-HTML-Logger-Testdaten-3000-QSOs.json  # Backup file with 3000 test QSOs. Not in the repository
-├── data/                            # Reference data used by the app (do not modify)
-│   ├── README.md
-│   ├── sec-zip-list.csv             # Postal codes CH/FL with LV95 coordinates (derived)
-│   ├── SEC2026_Relais-Liste.csv     # Relay list SEC 2026
-│   ├── SEC2026_Relais-Liste.md      # Relay list as a Markdown table
-│   └── raw/                         # Unmodified source data
-│       ├── ortschaftenverzeichnis_plz_2056.csv.zip
-│       ├── ortschaftenverzeichnis_plz_4326.csv.zip
-│       └── SEC2026_relais-liste als video.mpg  # Not in the repository
-├── design/                          # Own specifications
-│   ├── Funktionsbeschreibung.md     # Functional specification with numbers Dnnn
-│   └── Technische-Umsetzung.md      # Technical implementation with numbers Tnnn
-├── docs/
-│   └── reference/                   # External documents (third-party, read-only)
-│       ├── README.md
-│       ├── Reglement-SEC-2026-DE.pdf
-│       └── SEC26-Manual-de_V0003.pdf  # Not in the repository
-└── tests/                           # Tests of the program logic (Node.js). Not in the repository
-    ├── test-logic.js
-    └── reference/                   # Reference files with fictitious test data
-```
+| Folders and files                                | Description                                                 |
+| ------------------------------------------------ | ----------------------------------------------------------- |
+| -- SEC-Logger-by-HB9EVT.html                     | The program (one single file)                               |
+| -- CLAUDE.md                                     | Rules for Claude                                            |
+| -- README_deutsch_german.md                      | German original of this file                                |
+| -- README.md                                     | This file (English translation)                             |
+| -- DOCUMENTATION_deutsch_german.md               | Detailed documentation                                      |
+| -- DOCUMENTATION.md                              | English translation of the documentation                    |
+| -- CHANGELOG_deutsch_german.md                   | Changelog. Not in the repository                            |
+| -- LICENSE                                       | License (MIT) and third-party material                      |
+| -- .gitignore                                    | Allow-list of the files in the repository                   |
+| -- .gitattributes                                | Git settings (line endings)                                 |
+| -- SEC-HTML-Logger-Testdaten-3000-QSOs.json      | Backup file with 3000 test QSOs. Not in the repository      |
+| -- **data/**                                     | Reference data used by the app (do not modify)              |
+| -- -- README.md                                  | Contents of the folder                                      |
+| -- -- sec-zip-list.csv                           | Postal codes CH/FL with LV95 coordinates (derived)          |
+| -- -- SEC2026_Relais-Liste.csv                   | Relay list SEC 2026                                         |
+| -- -- SEC2026_Relais-Liste.md                    | Relay list as a Markdown table                              |
+| -- -- **raw/**                                   | Unmodified source data                                      |
+| -- -- -- ortschaftenverzeichnis_plz_2056.csv.zip |                                                             |
+| -- -- -- ortschaftenverzeichnis_plz_4326.csv.zip |                                                             |
+| -- -- -- SEC2026_relais-liste als video.mpg      | Not in the repository                                       |
+| -- **design/**                                   | Own specifications                                          |
+| -- -- Funktionsbeschreibung.md                   | Functional specification with numbers Dnnn                  |
+| -- -- Technische-Umsetzung.md                    | Technical implementation with numbers Tnnn                  |
+| -- **docs/**                                     | Documents                                                   |
+| -- -- **reference/**                             | External documents (third-party, read-only)                 |
+| -- -- -- README.md                               | Contents of the folder                                      |
+| -- -- -- Reglement-SEC-2026-DE.pdf               |                                                             |
+| -- -- -- SEC26-Manual-de_V0003.pdf               | Not in the repository                                       |
+| -- **tests/**                                    | Tests of the program logic (Node.js). Not in the repository |
+| -- -- test-logic.js                              |                                                             |
+| -- -- **reference/**                             | Reference files with fictitious test data                   |
 
 <br>
 
@@ -107,3 +106,10 @@ Third-party material is excluded from this and remains under the terms of the re
 
 Pepe HB9EVT, https://github.com/pepe-hb9evt<br>
 with support from the AI Claude by Anthropic<br>(see chapter "Spec-Driven Development with an AI").
+
+<br>
+
+## Is this tool worth a coffee to you?
+
+If you like this software and use it regularly, the author would be happy about a contribution to his coffee fund and a short message:<br>
+https://buymeacoffee.com/pepe.hb9evt

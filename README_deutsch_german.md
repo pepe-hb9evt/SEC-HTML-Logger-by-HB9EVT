@@ -54,40 +54,39 @@ Grundlegende Arbeitsregeln für die AI sind im Dokument `CLAUDE.md` geregelt.
 
 ## Ordnerstruktur
 
-```
-SEC-HTML-Logger/
-├── SEC-Logger-by-HB9EVT.html        # Das Programm (eine einzige Datei)
-├── CLAUDE.md                        # Regeln für Claude
-├── README_deutsch_german.md         # Diese Datei
-├── README.md                        # Englische Übersetzung dieser Datei
-├── DOCUMENTATION_deutsch_german.md  # Ausführliche Dokumentation
-├── DOCUMENTATION.md                 # Englische Übersetzung der Dokumentation
-├── CHANGELOG_deutsch_german.md      # Änderungsprotokoll. Nicht im Repository
-├── LICENSE                          # Lizenz (MIT) und Fremdmaterial
-├── .gitignore                       # Allow-List der Dateien im Repository
-├── .gitattributes                   # Git-Einstellungen (Zeilenenden)
-├── SEC-HTML-Logger-Testdaten-3000-QSOs.json  # Sicherungsdatei mit 3000 Test-QSOs. Nicht im Repository
-├── data/                            # Referenzdaten für die App (nicht verändern)
-│   ├── README.md
-│   ├── sec-zip-list.csv             # Postleitzahlen CH/FL mit LV95-Koordinaten (abgeleitet)
-│   ├── SEC2026_Relais-Liste.csv     # Relais-Liste SEC 2026
-│   ├── SEC2026_Relais-Liste.md      # Relais-Liste als Markdown-Tabelle
-│   └── raw/                         # Unveränderte Quelldaten
-│       ├── ortschaftenverzeichnis_plz_2056.csv.zip
-│       ├── ortschaftenverzeichnis_plz_4326.csv.zip
-│       └── SEC2026_relais-liste als video.mpg  # Nicht im Repository
-├── design/                          # Eigene Spezifikationen
-│   ├── Funktionsbeschreibung.md     # Funktionsbeschreibung mit Nummern Dnnn
-│   └── Technische-Umsetzung.md      # Technische Umsetzung mit Nummern Tnnn
-├── docs/
-│   └── reference/                   # Externe Dokumente (Dritte, nur lesen)
-│       ├── README.md
-│       ├── Reglement-SEC-2026-DE.pdf
-│       └── SEC26-Manual-de_V0003.pdf  # Nicht im Repository
-└── tests/                           # Tests der Programmlogik (Node.js). Nicht im Repository
-    ├── test-logic.js
-    └── reference/                   # Referenzdateien mit fiktiven Testdaten
-```
+| Ordner und Dateien                               | Erläuterung                                             |
+| ------------------------------------------------ | ------------------------------------------------------- |
+| -- SEC-Logger-by-HB9EVT.html                     | Das Programm (eine einzige Datei)                       |
+| -- CLAUDE.md                                     | Regeln für Claude                                       |
+| -- README_deutsch_german.md                      | Diese Datei                                             |
+| -- README.md                                     | Englische Übersetzung dieser Datei                      |
+| -- DOCUMENTATION_deutsch_german.md               | Ausführliche Dokumentation                              |
+| -- DOCUMENTATION.md                              | Englische Übersetzung der Dokumentation                 |
+| -- CHANGELOG_deutsch_german.md                   | Änderungsprotokoll. Nicht im Repository                 |
+| -- LICENSE                                       | Lizenz (MIT) und Fremdmaterial                          |
+| -- .gitignore                                    | Allow-List der Dateien im Repository                    |
+| -- .gitattributes                                | Git-Einstellungen (Zeilenenden)                         |
+| -- SEC-HTML-Logger-Testdaten-3000-QSOs.json      | Sicherungsdatei mit 3000 Test-QSOs. Nicht im Repository |
+| -- **data/**                                     | Referenzdaten für die App (nicht verändern)             |
+| -- -- README.md                                  | Inhalt des Ordners                                      |
+| -- -- sec-zip-list.csv                           | Postleitzahlen CH/FL mit LV95-Koordinaten (abgeleitet)  |
+| -- -- SEC2026_Relais-Liste.csv                   | Relais-Liste SEC 2026                                   |
+| -- -- SEC2026_Relais-Liste.md                    | Relais-Liste als Markdown-Tabelle                       |
+| -- -- **raw/**                                   | Unveränderte Quelldaten                                 |
+| -- -- -- ortschaftenverzeichnis_plz_2056.csv.zip |                                                         |
+| -- -- -- ortschaftenverzeichnis_plz_4326.csv.zip |                                                         |
+| -- -- -- SEC2026_relais-liste als video.mpg      | Nicht im Repository                                     |
+| -- **design/**                                   | Eigene Spezifikationen                                  |
+| -- -- Funktionsbeschreibung.md                   | Funktionsbeschreibung mit Nummern Dnnn                  |
+| -- -- Technische-Umsetzung.md                    | Technische Umsetzung mit Nummern Tnnn                   |
+| -- **docs/**                                     | Dokumente                                               |
+| -- -- **reference/**                             | Externe Dokumente (Dritte, nur lesen)                   |
+| -- -- -- README.md                               | Inhalt des Ordners                                      |
+| -- -- -- Reglement-SEC-2026-DE.pdf               |                                                         |
+| -- -- -- SEC26-Manual-de_V0003.pdf               | Nicht im Repository                                     |
+| -- **tests/**                                    | Tests der Programmlogik (Node.js). Nicht im Repository  |
+| -- -- test-logic.js                              |                                                         |
+| -- -- **reference/**                             | Referenzdateien mit fiktiven Testdaten                  |
 
 <br>
 
@@ -107,3 +106,10 @@ Fremdmaterial ist davon ausgenommen und steht unter den Bedingungen der jeweilig
 
 Pepe HB9EVT, https://github.com/pepe-hb9evt<br>
 mit Unterstützung durch die KI Claude von Anthropic<br>(vgl. Kapitel "Spec-Driven Development with an AI").
+
+<br>
+
+## Ist dir dieses Tool einen Kaffee wert?
+
+Wenn dir diese Software gefällt und du sie wiederkehrend verwendest, würde sich der Autor über einen Batzen in seine Kaffeekasse sowie eine kurze Nachricht freuen:<br>
+https://buymeacoffee.com/pepe.hb9evt
